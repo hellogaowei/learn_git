@@ -1,0 +1,30 @@
+# 登录测试数据
+- case_name: 正常登录
+  case_type: success
+  username: "QUALITY"
+  password: "demo123"
+  expected: "登录成功"
+
+- case_name: 用户名错误
+  case_type: failure
+  username: "wrong_user"
+  password: "demo123"
+  expected: "Error: Incorrect username"
+
+- case_name: 密码错误
+  case_type: failure
+  username: "QUALITY"
+  password: "wrong_password"
+  expected: "Error: Invalid password"
+
+- case_name: 用户名为空
+  case_type: failure
+  username: ""
+  password: "demo123"
+  expected: "Error: Username required"
+
+- case_name: 密码为空
+  case_type: failure
+  username: "QUALITY"
+  password: ""
+  expected: "Error: Password required"

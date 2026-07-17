@@ -1,0 +1,63 @@
+
+# 项目基础配置
+project:
+  # 项目名称
+  name: "Web UI自动化测试框架"
+  # 测试环境
+  env: "test"
+  # 基础URL
+  base_url: "https://walkthrough.mabl.com/"
+
+# 浏览器配置
+browser:
+  # 浏览器类型: chromium, firefox, webkit
+  type: "chromium"
+  # 是否无头模式
+  headless: false
+  # 是否使用慢速模式（方便调试）
+  slow_mo: 100
+  # 浏览器窗口大小
+  viewport:
+    width: 1920
+    height: 1080
+  # 超时时间（毫秒）
+  timeout: 30000
+
+# 钉钉通知配置
+dingtalk:
+  # 是否开启钉钉通知
+  enabled: false
+  # 钉钉机器人Webhook地址
+  webhook: "https://oapi.dingtalk.com/robot/send?access_token=your_access_token"
+  # 关键词（如果机器人设置了关键词安全）
+  keyword: "自动化测试"
+  # 加签密钥（如果机器人设置了加签安全）
+  secret: ""
+
+# 企业微信通知配置
+wechat:
+  # 是否开启企业微信通知
+  enabled: false
+  # 企业微信机器人Webhook地址
+  webhook: "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=your_key"
+
+# 测试数据配置
+test_data:
+  # 测试数据文件路径
+  data_dir: "./data"
+
+# 日志配置
+log:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  level: "INFO"
+  # 日志文件路径
+  file_path: "./logs"
+  # 日志文件名格式
+  file_name: "test_{time:YYYY-MM-DD}.log"
+
+# Allure报告配置
+allure:
+  # Allure结果目录
+  results_dir: "./reports/allure-results"
+  # Allure报告目录
+  report_dir: "./reports/allure-report"
